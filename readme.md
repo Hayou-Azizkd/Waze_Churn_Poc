@@ -28,7 +28,6 @@ L’enjeu n’est pas d’automatiser les décisions, mais de **mieux orienter l
 > **Ce PoC vise à construire un modèle de prédiction de churn mensuel pour aider l’équipe produit à identifier les utilisateurs à risque, afin de proposer des actions de rétention ciblées.**
 
 L’objectif principal est d’évaluer la **faisabilité**, la **pertinence** et les **limites** d’une approche basée sur l’IA dans un cadre d’aide à la décision.
-
 Dans le cadre de ce PoC, le score vise notamment à **identifier un sous-ensemble prioritaire d’utilisateurs** (par exemple les **20 % présentant le risque de churn le plus élevé**), afin de concentrer les efforts d’analyse et de rétention.
 
 ---

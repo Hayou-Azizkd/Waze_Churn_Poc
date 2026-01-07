@@ -153,7 +153,8 @@ Ce PoC constitue une **base de réflexion pertinente** avant toute décision d�
 ## 13. Schéma conceptuel
 
 **Flux conceptuel :**  
-Données comportementales → Score de churn → Analyse humaine → Décision produit
+<img width="1065" height="323" alt="image" src="https://github.com/user-attachments/assets/8f6eeb16-d9f5-4175-a9dd-a1467ffd5458" />
+
 
 ---
 
